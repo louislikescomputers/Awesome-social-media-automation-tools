@@ -33,6 +33,7 @@ Curated tools for scheduling, analytics, monitoring, and automation across socia
 | SocialChamp    | Scheduling, analytics, content curation, team collaboration | Freemium      | Cloud-Based    | Facebook, Instagram, Twitter, LinkedIn    | [socialchamp.io](https://socialchamp.io) | Buffer, Hootsuite           |
 | NapoleonCat    | Scheduling, analytics, social inbox, automated moderation | Paid          | Cloud-Based    | Facebook, Instagram, Twitter, LinkedIn    | [napoleoncat.com](https://napoleoncat.com) | Agorapulse, Sprout Social   |
 | eClincher      | Scheduling, analytics, social inbox, content curation    | Paid          | Cloud-Based    | Facebook, Instagram, Twitter, LinkedIn    | [eclincher.com](https://eclincher.com) | Hootsuite, Sprout Social    |
+| Overdrive Lab Agent | Draft, review and schedule brand posts from MCP clients, and check how they performed | Paid | Cloud-Based | X, Facebook, Instagram, Threads, Bluesky | [overdrivelab.com/agents](https://overdrivelab.com/agents) | Buffer, Hootsuite |
 
 ## Contributing
 
